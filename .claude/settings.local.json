@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk -F';' '{print $15}')",
+      "Bash(grep -v \"^$\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}'\\)\")",
+      "Bash(awk -F';' '{print $16}')",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'ASH_COATED_OSMIUM day-2: min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'INTARIAN_PEPPER_ROOT day-2: min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'ASH_COATED_OSMIUM day0: min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'INTARIAN_PEPPER_ROOT day0: min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}'\\)\")",
+      "Bash(awk -F';' '$16 > 0 {print $16}')",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'ASH_COATED_OSMIUM day-2 \\(non-zero\\): min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}, n={len\\(d\\)}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'INTARIAN_PEPPER_ROOT day-2 \\(non-zero\\): min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}, n={len\\(d\\)}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'INTARIAN_PEPPER_ROOT day-1 \\(non-zero\\): min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}, n={len\\(d\\)}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'INTARIAN_PEPPER_ROOT day0 \\(non-zero\\): min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}, n={len\\(d\\)}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'ASH_COATED_OSMIUM day0 \\(non-zero\\): min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}, n={len\\(d\\)}'\\)\")",
+      "Bash(python3 -c \"import sys; d=[float\\(x.strip\\(\\)\\) for x in sys.stdin if x.strip\\(\\)]; print\\(f'ASH_COATED_OSMIUM day-1 \\(non-zero\\): min={min\\(d\\)}, max={max\\(d\\)}, mean={sum\\(d\\)/len\\(d\\):.1f}, n={len\\(d\\)}'\\)\")",
+      "Bash(python run_optimization.py)",
+      "Bash(pip install *)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

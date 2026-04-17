@@ -1,0 +1,4706 @@
+[
+  {
+    "rank": 1,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 2,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 3,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 4,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 5,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 6,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 7,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 8,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 9,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 10,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 11,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 12,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 13,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 14,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 15,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 16,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 17,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 18,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 19,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 20,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 21,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 22,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 23,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 24,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 25,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 26,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 27,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 28,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 29,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 30,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 31,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 32,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 33,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 34,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 35,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 36,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 37,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 38,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 39,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 40,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 41,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 42,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 43,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 44,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 45,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 46,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 47,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 48,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 49,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 50,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 51,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 52,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 53,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 54,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 55,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 56,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 57,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 58,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 59,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 60,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 61,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 62,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 63,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 64,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 65,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 66,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 67,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 68,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 69,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 70,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 71,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 72,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 73,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 74,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 75,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 76,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 77,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 78,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 79,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 80,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 1,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 81,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 82,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 83,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 84,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 85,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 86,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 87,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 88,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 89,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 90,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 91,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 92,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 93,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 94,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 95,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 96,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 97,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 98,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 99,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 100,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 101,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 102,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 103,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 104,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 105,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 106,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 107,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 108,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 109,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 110,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 111,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 112,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 113,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 114,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 115,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 116,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 117,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 118,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 119,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 120,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 121,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 122,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 123,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 124,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 125,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 126,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 127,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 128,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 2,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 129,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 130,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 131,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 132,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 133,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 134,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 135,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 136,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 137,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 138,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 139,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 140,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 141,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 142,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 143,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 144,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 145,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 146,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 147,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 148,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 149,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 150,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 151,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 152,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 153,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 154,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 155,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 156,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 157,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 158,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 159,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 160,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 161,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 162,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 163,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 164,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 165,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 166,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 167,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 168,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 169,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 170,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 171,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 172,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 173,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 174,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 175,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 176,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 3,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 177,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 178,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 179,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 180,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 181,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 182,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 183,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 184,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 185,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 186,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 187,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 188,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 1,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 189,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 190,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 191,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 192,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 193,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 194,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 195,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 196,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 197,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 198,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 199,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 200,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 2,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 201,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 202,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 203,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 204,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 205,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 206,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 207,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 208,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 209,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 210,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 211,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 212,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 3,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 213,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 214,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 215,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 5,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 216,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 217,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 218,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 10,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 219,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 220,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 221,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 20,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 222,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 20
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 223,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  {
+    "rank": 224,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 1,
+      "make_bid_edge": 4,
+      "make_ask_edge": 4,
+      "adverse_volume": 999,
+      "soft_position_limit": 60
+    },
+    "total_pnl": 109310.0,
+    "pnl_per_day": [
+      53559.5,
+      31659.5,
+      24091.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  }
+]

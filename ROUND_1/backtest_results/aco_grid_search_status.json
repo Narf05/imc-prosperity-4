@@ -1,0 +1,10 @@
+{
+  "output_file": "c:\\Users\\frato\\OneDrive\\Documents\\Hackathons\\imc-prosperity\\ROUND_1\\backtest_results\\aco_grid_search.json",
+  "completed_combinations": 768,
+  "total_combinations": 768,
+  "remaining_combinations": 0,
+  "percent_complete": 100.0,
+  "best_total_pnl_so_far": 11056.0,
+  "last_saved": null,
+  "saved_at_epoch": 1776357314.5987906
+}

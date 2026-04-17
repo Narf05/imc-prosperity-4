@@ -1,0 +1,31 @@
+{
+  "output_file": "C:\\Users\\frato\\OneDrive\\Documents\\Hackathons\\imc-prosperity\\ROUND_1\\backtest_results\\ipr_grid_search.json",
+  "primary_output_file": "C:\\Users\\frato\\OneDrive\\Documents\\Hackathons\\imc-prosperity\\ROUND_1\\backtest_results\\ipr_grid_search.json",
+  "completed_combinations": 224,
+  "total_combinations": 2880,
+  "remaining_combinations": 2656,
+  "percent_complete": 7.7778,
+  "best_total_pnl_so_far": 129710.0,
+  "last_saved": {
+    "combo_index": 224,
+    "params": {
+      "ema_alpha": 0.03,
+      "take_width": 2,
+      "make_bid_edge": 1,
+      "make_ask_edge": 3,
+      "adverse_volume": 20,
+      "soft_position_limit": 40
+    },
+    "total_pnl": 129710.0,
+    "pnl_per_day": [
+      55961.5,
+      40476.5,
+      33272.0
+    ],
+    "final_positions": {
+      "INTARIAN_PEPPER_ROOT": 68,
+      "ASH_COATED_OSMIUM": 0
+    }
+  },
+  "saved_at_epoch": 1776441058.0537448
+}

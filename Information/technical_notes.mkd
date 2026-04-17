@@ -1,0 +1,30 @@
+# Technical Notes
+
+There are a few technicalities that players should take into account when writing an algorithms:
+
+1. Only the libraries noted at the bottom of this page under “Supported Libraries” are allowed to be used by the algorithm. These are listed in Appendix C.
+2. Each time the “run” method is called, it should generate a response in 900ms, which should be reasonable as the average is ≤ 100ms; otherwise, the function call will time out. Players should make sure that their algorithms are sufficiently lightweight to make sure this requirement is met.
+
+# Available Resources to Help Build the Algorithm
+
+To aid players in building the algorithm several resources are made available:
+
+1. For every new product introduced several days of sample data are provided. For each of these days two .csv’s are available, one containing a list of all the trades done on that day, and one showing the market orders at every time step. Examples of the file formats:
+    1. .csv file with trade example
+    2. .csv file with market orders example
+2. When players upload their algorithms on the Prosperity platform, the algorithm is tested for 1000 iterations using data from a sample day (different than the actual day that will be used for the challenge). After the run a log file is provided which can aid players in debugging their algorithms. To aid debugging, the log file also contains the output of any print statements that players put within the `run` method of their trading class.
+
+
+All the standard python libraries included in Python 3.12 are fully supported, including the libraries below that might be of interest to you to run during the simulation. Importing other, external libraries is not supported.
+
+[pandas](https://pandas.pydata.org/)
+
+[NumPy](https://numpy.org/)
+
+[statistics](https://docs.python.org/3.9/library/statistics.html)
+
+[math](https://docs.python.org/3.9/library/math.html)
+
+[typing](https://docs.python.org/3.9/library/typing.html)
+
+[jsonpickle](https://jsonpickle.github.io/)
